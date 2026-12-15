@@ -1,14 +1,14 @@
 # Tae Ho Jang · 장태호
 
-[![Tae Ho Jang | CAD and AI automation](https://github.com/dooosp/dooosp/raw/refs/heads/main/portfolio/TaeHo_Banner.png)](https://taeho-engineering-lab.jangho1383.chatgpt.site/)
+[![Tae Ho Jang | CAD and AI automation](https://github.com/dooosp/dooosp/raw/refs/heads/main/portfolio/TaeHo_Banner.png)](https://dooosp.github.io/)
 
-**[프로젝트 둘러보기](https://taeho-engineering-lab.jangho1383.chatgpt.site/) · [Explore in English](https://taeho-engineering-lab.jangho1383.chatgpt.site/?lang=en)**
+**[프로젝트 둘러보기](https://dooosp.github.io/) · [Explore in English](https://dooosp.github.io/?lang=en)**
 
-[한국어 PDF](https://taeho-engineering-lab.jangho1383.chatgpt.site/TaeHo_Portfolio_KO.pdf) · [English PDF](https://taeho-engineering-lab.jangho1383.chatgpt.site/TaeHo_Portfolio_EN.pdf)
+[한국어 PDF](https://dooosp.github.io/TaeHo_Portfolio_KO.pdf) · [English PDF](https://dooosp.github.io/TaeHo_Portfolio_EN.pdf)
 
 Watch a 30-second walkthrough in your browser · 자막 영상 3편
 
-[CAD & inspection](https://taeho-engineering-lab.jangho1383.chatgpt.site/?lang=en#cad) · [Video checks](https://taeho-engineering-lab.jangho1383.chatgpt.site/?lang=en#wonhwa) · [Technical sales](https://taeho-engineering-lab.jangho1383.chatgpt.site/?lang=en#b2b)
+[CAD & inspection](https://dooosp.github.io/?lang=en#cad) · [Video checks](https://dooosp.github.io/?lang=en#wonhwa) · [Technical sales](https://dooosp.github.io/?lang=en#b2b)
 
 I build tools that help people review design changes, inspect images and check technical requirements. I use Python, Node.js and FreeCAD, with AI tools for implementation and testing.
 
