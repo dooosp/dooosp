@@ -1,6 +1,10 @@
 # Tae Ho Jang · 장태호
 
-**Mechanical engineering · CAD automation · AI-assisted development**
+[![Tae Ho Jang | CAD and AI automation](https://github.com/dooosp/dooosp/raw/refs/heads/main/portfolio/TaeHo_Banner.png)](https://github.com/dooosp/dooosp/blob/main/portfolio/TaeHo_Portfolio.pdf)
+
+**[View my five-page portfolio · 도면과 실제 검증 장면 보기 (PDF)](https://github.com/dooosp/dooosp/blob/main/portfolio/TaeHo_Portfolio.pdf)**
+
+30-second walkthroughs · 자막 영상 (MP4)   /   [CAD & inspection](https://github.com/dooosp/dooosp/raw/refs/heads/main/portfolio/CAD_30s.mp4) · [Video checks](https://github.com/dooosp/dooosp/raw/refs/heads/main/portfolio/WONHWA_30s.mp4) · [Technical sales](https://github.com/dooosp/dooosp/raw/refs/heads/main/portfolio/B2B_30s.mp4)
 
 I build tools that help people review design changes, inspect images and check technical requirements. I use Python, Node.js and FreeCAD, with AI tools for implementation and testing.
 
