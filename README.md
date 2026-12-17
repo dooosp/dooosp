@@ -2,13 +2,13 @@
 
 [![Tae Ho Jang | CAD and AI automation](https://github.com/dooosp/dooosp/raw/refs/heads/main/portfolio/TaeHo_Banner.png)](https://dooosp.github.io/)
 
-**[프로젝트 둘러보기](https://dooosp.github.io/) · [Explore in English](https://dooosp.github.io/?lang=en)**
+**[프로젝트 둘러보기](https://dooosp.github.io/) · [Explore in English](https://dooosp.github.io/en.html)**
 
 [한국어 PDF](https://dooosp.github.io/TaeHo_Portfolio_KO.pdf) · [English PDF](https://dooosp.github.io/TaeHo_Portfolio_EN.pdf)
 
 Watch a 30-second walkthrough in your browser · 자막 영상 3편
 
-[CAD & inspection](https://dooosp.github.io/?lang=en#cad) · [Video checks](https://dooosp.github.io/?lang=en#wonhwa) · [Technical sales](https://dooosp.github.io/?lang=en#b2b)
+[CAD & inspection](https://dooosp.github.io/en.html#cad) · [Video checks](https://dooosp.github.io/en.html#wonhwa) · [Technical sales](https://dooosp.github.io/en.html#b2b)
 
 I build tools that help people review design changes, inspect images and check technical requirements. I use Python, Node.js and FreeCAD, with AI tools for implementation and testing.
 
@@ -24,4 +24,4 @@ I build tools that help people review design changes, inspect images and check t
 
 The inspection and specification examples use synthetic data. They demonstrate review workflows and do not establish production performance.
 
-[LinkedIn](https://www.linkedin.com/in/%ED%83%9C%ED%98%B8-%EC%9E%A5-923b61226/) · [MALMO — Korean learning web app](https://taeho-malmo.netlify.app/)
+[LinkedIn](https://www.linkedin.com/in/taeho-jang/) · [MALMO — Korean learning web app](https://taeho-malmo.netlify.app/)
