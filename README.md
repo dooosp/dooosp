@@ -1,27 +1,31 @@
-# Tae Ho Jang · 장태호
+## Tae Ho Jang · 장태호
 
-[![Tae Ho Jang | CAD and AI automation](https://github.com/dooosp/dooosp/raw/refs/heads/main/portfolio/TaeHo_Banner.png)](https://dooosp.github.io/)
+[![Mechanical engineering, design review and visual inspection](portfolio/TaeHo_Banner.png)](https://dooosp.github.io/)
 
-**[프로젝트 둘러보기](https://dooosp.github.io/) · [Explore in English](https://dooosp.github.io/en.html)**
+기계 설계가 바뀌면 다시 측정할 치수를 찾고, 검사 영상의 자동 판정이 어려운 경우를 구분하는 도구를 만듭니다.
 
-[한국어 PDF](https://dooosp.github.io/TaeHo_Portfolio_KO.pdf) · [English PDF](https://dooosp.github.io/TaeHo_Portfolio_EN.pdf)
+[한국어 포트폴리오](https://dooosp.github.io/) · [English portfolio](https://dooosp.github.io/en.html) · [한국어 PDF](https://dooosp.github.io/TaeHo_Portfolio_KO.pdf) · [English PDF](https://dooosp.github.io/TaeHo_Portfolio_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/taeho-jang/)
 
-Watch a 30-second walkthrough in your browser · 자막 영상 3편
+### 01 · [FreeCAD Automation](https://github.com/dooosp/freecad-automation)
 
-[CAD & inspection](https://dooosp.github.io/en.html#cad) · [Video checks](https://dooosp.github.io/en.html#wonhwa) · [Technical sales](https://dooosp.github.io/en.html#b2b)
+**Which dimensions need rechecking after a design change?** I compare STEP solids, identify hole axes and check machining clearance. In a gear housing, the shaft spacing moved from **60 to 62 mm**. The drawing supplied a separate tolerance change. The drain still fails a clearance check.
 
-I build tools that help people review design changes, inspect images and check technical requirements. I use Python, Node.js and FreeCAD, with AI tools for implementation and testing.
+**14 of 17 external STEP models** met all scored criteria. Three matched partly, including a missed eight-hole pattern.
 
-기계공학을 전공하고 설계 변경과 검사 자료를 비교하는 도구를 만듭니다. 아래 세 프로젝트에서 검토자가 무엇을 확인하고 결정하는지 살펴볼 수 있습니다.
+[Design review](https://dooosp.github.io/en.html#cad) · [검사표](https://dooosp.github.io/evidence/inspection_checksheet.csv) · [Reproduction files](https://dooosp.github.io/evidence/gear/ks-gh-001.zip)
 
-| Question | Project and output |
-| --- | --- |
-| What needs another inspection after a design change? | [FreeCAD Automation](https://github.com/dooosp/freecad-automation) generates drawings, compares revisions and builds a reinspection checklist. |
-| Where does this mark belong on the drawing? | [Manufacturing Vision Studio](https://github.com/dooosp/manufacturing-vision-studio) connects synthetic inspection images to a part revision and a reviewer's decision. |
-| Is the requirement unmet or is evidence missing? | [B2B Lead Agent](https://github.com/dooosp/b2b-lead-agent) compares three revisions of a fictional customer's specification. |
+### 02 · [Manufacturing Vision Studio](https://github.com/dooosp/manufacturing-vision-studio)
 
-[![A synthetic inspection case with reference and inspection images](https://github.com/dooosp/manufacturing-vision-studio/raw/HEAD/docs/screenshots/workbench-en.png)](https://github.com/dooosp/manufacturing-vision-studio)
+**When should a photo go to a reviewer?** I added geometric alignment and illumination correction. On a controlled synthetic plate, pixel recall for a 3 px scratch rose from 0% to 98.81%.
 
-The inspection and specification examples use synthetic data. They demonstrate review workflows and do not establish production performance.
+On the same 353 [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) images, automatic decisions rose from 32 in v2 to **334 in both v2.1 and v2.2**. Inspecting screws by region raised detections from **3 to 44 of 119** at the 95th percentile and cut false alarms from 3 to 1. I kept v2.2 experimental because it missed all 49 head and neck scratches and lost the three previous hits.
 
-[LinkedIn](https://www.linkedin.com/in/taeho-jang/) · [MALMO — Korean learning web app](https://taeho-malmo.netlify.app/)
+[검사 시연](https://dooosp.github.io/#vision) · [Results and limits](https://dooosp.github.io/en.html#benchmark) · [Aggregates](https://dooosp.github.io/evidence/vision-comparison.json)
+
+MVTec AD © 2019 MVTec Software GmbH · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+### Production note · [WONHWA STUDIO](https://dooosp.github.io/en.html#wonhwa)
+
+I deliberately delayed a tile in a copy of a Blender scene. A first-contact check caught the shift from frame 73 to 79 at 24 fps, exactly **0.25 seconds**. [QA record](https://dooosp.github.io/evidence/wonhwa-excerpt.json)
+
+**Other side projects** · [b2b-lead-agent](https://github.com/dooosp/b2b-lead-agent) · [MALMO](https://taeho-malmo.netlify.app/)
