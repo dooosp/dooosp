@@ -18,9 +18,11 @@
 
 **When should a photo go to a reviewer?** I added geometric alignment and illumination correction. On a controlled synthetic plate, pixel recall for a 3 px scratch rose from 0% to 98.81%.
 
-I compared crest shape and groove contrast on the same 353 [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) images. v2.5 and v2.6 both made **334 automatic decisions**. Thread detections rose from **38 to 43 of 46** and correct inspection points from **29 to 38**. Both versions flagged the same one of 41 good screws. I revised the location rule after reviewing mistakes. A second camera exposed a limit. All 1,000 upright images went to review with the original models.
+On 353 [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) images I automated **334 decisions**, detected **43 of 46** damaged threads and placed a point inside **38** annotations. I revised the location rule on this benchmark.
 
-[검사 시연](https://dooosp.github.io/#vision) · [Results and limits](https://dooosp.github.io/en.html#benchmark) · [Aggregates](https://dooosp.github.io/evidence/vision-relief.json)
+A different camera required a separate M2 model. I measured the screw shoulders and corrected camera roll. On the same 1,000 photos, v2.7 detected **357 of 500 defects**, up from 295. False alarms fell from **24 to 8 of 500** good screws. One defect went to review and 142 were missed. M2 has image labels only. The [results and limits](https://dooosp.github.io/en.html#benchmark) include the two simulated conditions where a metric worsened.
+
+[검사 시연](https://dooosp.github.io/#vision) · [MVTec results](https://dooosp.github.io/evidence/vision-relief.json) · [M2 results](https://dooosp.github.io/evidence/vision-m2.json)
 
 MVTec AD © 2019 MVTec Software GmbH · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
