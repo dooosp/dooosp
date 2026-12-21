@@ -18,11 +18,13 @@
 
 **When should a photo go to a reviewer?** I added geometric alignment and illumination correction. On a controlled synthetic plate, pixel recall for a 3 px scratch rose from 0% to 98.81%.
 
-On the same 353 [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) images, v2.4 and v2.5 each made **334 automatic decisions**. I aligned the thread pattern and compared neighboring turns. Thread detections rose from **28 to 38 of 46**. The proposed point fell inside the damage in **29 cases**, up from 18. I revised location selection after examining earlier failures. Both versions raised one false alarm among 41 good screws. The 12 conditions reuse the same 160 screw images. Validation on new captures is still needed.
+I compared crest shape and groove contrast on the same 353 [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) images. v2.5 and v2.6 both made **334 automatic decisions**. Thread detections rose from **38 to 43 of 46** and correct inspection points from **29 to 38**. Both versions flagged the same one of 41 good screws. I revised the location rule after reviewing mistakes. A second camera exposed a limit. All 1,000 upright images went to review with the original models.
 
-[검사 시연](https://dooosp.github.io/#vision) · [Results and limits](https://dooosp.github.io/en.html#benchmark) · [Aggregates](https://dooosp.github.io/evidence/vision-thread.json)
+[검사 시연](https://dooosp.github.io/#vision) · [Results and limits](https://dooosp.github.io/en.html#benchmark) · [Aggregates](https://dooosp.github.io/evidence/vision-relief.json)
 
 MVTec AD © 2019 MVTec Software GmbH · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Camera check on [M2 V2](https://doi.org/10.17632/2y6mcsyrpy.2), Prastio & Indrawan, 2026 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ### Production note · [WONHWA STUDIO](https://dooosp.github.io/en.html#wonhwa)
 
