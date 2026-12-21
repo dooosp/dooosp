@@ -18,9 +18,9 @@
 
 **When should a photo go to a reviewer?** I added geometric alignment and illumination correction. On a controlled synthetic plate, pixel recall for a 3 px scratch rose from 0% to 98.81%.
 
-On the same 353 [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) images, v2.2 and v2.3 both made **334 automatic decisions**. Checking streak direction and brightness recovered 32 head and neck scratches. Screw detections rose from **44 to 76 of 119** with one false alarm in 41 good screws. Darkening the images by 10% raised false alarms to 19 in both versions, so this remains an offline experiment.
+On the same 353 [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) images, v2.3 and v2.4 both made **334 automatic decisions**. I checked alignment under changing light and compared each region with normal surfaces. Screw detections rose from **76 to 96 of 119** with the same false alarm in 41 good screws. Only 15 of the 20 new alerts peaked inside the defect. Dimming the images by 10% reduced v2.3 detections to 68. On the same dimmed images v2.4 found 94. Independent captures are still needed.
 
-[검사 시연](https://dooosp.github.io/#vision) · [Results and limits](https://dooosp.github.io/en.html#benchmark) · [Aggregates](https://dooosp.github.io/evidence/vision-scratches.json)
+[검사 시연](https://dooosp.github.io/#vision) · [Results and limits](https://dooosp.github.io/en.html#benchmark) · [Aggregates](https://dooosp.github.io/evidence/vision-lighting.json)
 
 MVTec AD © 2019 MVTec Software GmbH · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
