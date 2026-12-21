@@ -18,9 +18,11 @@
 
 **When should a photo go to a reviewer?** I added geometric alignment and illumination correction. On a controlled synthetic plate, pixel recall for a 3 px scratch rose from 0% to 98.81%.
 
-The [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) study exposed the limit of a single reference. **32 of 353 images** received automatic decisions from v2. The other **321** needed review. The reported image AUROC covers only images with scores.
+On the same 353 [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) images, automatic decisions rose from 32 in v2 to **334 in both v2.1 and v2.2**. Inspecting screws by region raised detections from **3 to 44 of 119** at the 95th percentile and cut false alarms from 3 to 1. I kept v2.2 experimental because it missed all 49 head and neck scratches and lost the three previous hits.
 
-[검사 시연](https://dooosp.github.io/#vision) · [Benchmark and cost comparison](https://dooosp.github.io/en.html#benchmark) · [MVTec data terms](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[검사 시연](https://dooosp.github.io/#vision) · [Results and limits](https://dooosp.github.io/en.html#benchmark) · [Aggregates](https://dooosp.github.io/evidence/vision-comparison.json)
+
+MVTec AD © 2019 MVTec Software GmbH · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ### Production note · [WONHWA STUDIO](https://dooosp.github.io/en.html#wonhwa)
 
